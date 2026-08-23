@@ -1,0 +1,12 @@
+# py-tictactoe-minimax-ai-base - Desichul Project - Open-Source Project
+Tic Tac Toe console game with backtracking minimax algorithm.
+Run: `python src/game.py`
+
+---
+*Maintained and deployed by the py-tictactoe-minimax-ai-base team.*
+
+---
+*Released under the MIT License by Sassywow.*
+
+---
+*Released under the MIT License by Desichul.*
